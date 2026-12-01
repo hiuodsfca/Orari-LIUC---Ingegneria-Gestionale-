@@ -116,9 +116,9 @@ BEGIN:VEVENT
 SUMMARY:Servizi Energetici per l'industria
 DTSTART;TZID=Europe/Rome:20261214T083000
 DTEND;TZID=Europe/Rome:20261214T123000
-UID:LIUC-329868-14122026@orari.liuc.it
-DESCRIPTION:Stato: Confermato\nTipologia: Lezione\nDocente: LEZZI ADRIANO 
- MARIA\nCodice Corso: N13314\nCurriculum: L09A (IG|2)
+UID:LIUC-330796-14122026@orari.liuc.it
+DESCRIPTION:Stato: Confermato\nTipologia: Lezione\nDocente: PIATTI ALBERTO
+ \nCodice Corso: N13314\nCurriculum: L09A (IG|2)
 LOCATION:C108
 END:VEVENT
 BEGIN:VEVENT
